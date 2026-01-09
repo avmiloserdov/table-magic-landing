@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TableMagic — сервис автоматического извлечения данных из договоров в Excel для риелторов и агентств недвижимости">
+  <title>TableMagic — Превратите договоры в Excel за минуты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <a href="#" class="header__logo">TableMagic</a>
+
+      <nav class="header__nav">
+        <a href="#how-it-works" class="header__nav-link">Как работает</a>
+        <a href="#pricing" class="header__nav-link">Тарифы</a>
+        <a href="#faq" class="header__nav-link">FAQ</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#" class="header__nav-link">Войти</a>
+        <a href="#" class="button button--primary">Попробовать бесплатно</a>
+      </div>
+
+      <div class="header__burger" id="burger">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="header__mobile-menu" id="mobile-menu">
+      <span class="header__mobile-close" id="mobile-close">&times;</span>
+      <nav class="header__mobile-nav">
+        <a href="#how-it-works" class="header__mobile-nav-link">Как работает</a>
+        <a href="#pricing" class="header__mobile-nav-link">Тарифы</a>
+        <a href="#faq" class="header__mobile-nav-link">FAQ</a>
+        <a href="#" class="header__mobile-nav-link">Войти</a>
+        <a href="#" class="button button--primary">Попробовать бесплатно</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mt-72">
+
+    <!-- SECTION 1: HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content">
+          <div class="hero__text">
+            <h1 class="hero__title">Превратите договоры в Excel за минуты</h1>
+            <p class="hero__subtitle">Загрузите PDF или сканы договоров — получите готовую таблицу со всеми ключевыми данными. Без ручного копирования, без ошибок.</p>
+            <a href="#" class="button button--primary hero__cta">Попробовать бесплатно</a>
+            <p class="hero__trust">Уже обработано 50 000+ договоров</p>
+          </div>
+          <div class="hero__animation">
+            <div class="hero__animation-container" id="hero-animation">
+              <!-- SVG Animation will be here -->
+              <div class="placeholder-animation">
+                <div class="placeholder-animation__doc">
+                  <h4>ДОГОВОР КУПЛИ-ПРОДАЖИ</h4>
+                  <p>№ 127/2024</p>
+                  <p class="highlight highlight--yellow">Продавец: Иванов И.И.</p>
+                  <p class="highlight highlight--pink">Покупатель: Петров П.П.</p>
+                  <p class="highlight highlight--mint">Адрес: ул. Ленина, 15-42</p>
+                  <p class="highlight highlight--yellow">Сумма: 8 500 000 ₽</p>
+                </div>
+                <div class="placeholder-animation__arrow">→</div>
+                <div class="placeholder-animation__table">
+                  <table>
+                    <tr><td>№ договора</td><td class="highlight highlight--yellow">127/2024</td></tr>
+                    <tr><td>Продавец</td><td class="highlight highlight--pink">Иванов И.И.</td></tr>
+                    <tr><td>Покупатель</td><td class="highlight highlight--mint">Петров П.П.</td></tr>
+                    <tr><td>Адрес</td><td class="highlight highlight--yellow">ул. Ленина, 15-42</td></tr>
+                    <tr><td>Сумма</td><td class="highlight highlight--pink">8 500 000 ₽</td></tr>
+                  </table>
+                  <div class="placeholder-animation__badge">✓ 95% точность</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: LOGOS (CLIENTS) -->
+    <section class="logos section--light">
+      <div class="container">
+        <h3 class="logos__title text-center mb-48">Нам доверяют агентства недвижимости</h3>
+        <div class="logos__marquee">
+          <div class="logos__track">
+            <div class="logos__item">НедвижПро</div>
+            <div class="logos__item">КвартираМосква</div>
+            <div class="logos__item">ЮрДом</div>
+            <div class="logos__item">РиелторПлюс</div>
+            <div class="logos__item">ДомСтрой</div>
+            <div class="logos__item">Мегаполис</div>
+            <!-- Duplicate for infinite scroll -->
+            <div class="logos__item">НедвижПро</div>
+            <div class="logos__item">КвартираМосква</div>
+            <div class="logos__item">ЮрДом</div>
+            <div class="logos__item">РиелторПлюс</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PROBLEM -->
+    <section class="problem section--light">
+      <div class="container">
+        <h2 class="problem__title text-center mb-48">Знакомая ситуация?</h2>
+        <div class="problem__grid">
+          <div class="card problem__card">
+            <div class="problem__icon">📋</div>
+            <h3 class="problem__card-title mb-16">Копируете данные вручную</h3>
+            <p>Каждый договор — это 10-15 минут монотонного переноса цифр в таблицу</p>
+          </div>
+          <div class="card problem__card">
+            <div class="problem__icon">❌</div>
+            <h3 class="problem__card-title mb-16">Ошибки в отчётах</h3>
+            <p>Перепутали сумму или дату — и вот уже клиент недоволен, а бухгалтерия требует переделать</p>
+          </div>
+          <div class="card problem__card">
+            <div class="problem__icon">⏰</div>
+            <h3 class="problem__card-title mb-16">Отчёт нужен «на вчера»</h3>
+            <p>Руководитель просит сводку по 30 договорам через час. Знакомо?</p>
+          </div>
+          <div class="card problem__card">
+            <div class="problem__icon">💸</div>
+            <h3 class="problem__card-title mb-16">Время уходит не на сделки</h3>
+            <p>Пока вы заполняете таблицы, конкуренты закрывают сделки</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SOLUTION -->
+    <section class="solution">
+      <div class="container">
+        <div class="solution__content">
+          <div class="solution__text">
+            <h2 class="solution__title mb-24">TableMagic делает это за вас</h2>
+            <p class="solution__description">Один инструмент вместо часов ручной работы. Загрузите договоры в любом формате — получите готовый Excel со всеми нужными данными. Спорные места подсвечены для быстрой проверки.</p>
+          </div>
+          <div class="solution__image">
+            <div class="placeholder-image">Скриншот интерфейса</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: HOW IT WORKS -->
+    <section class="how-it-works section--light" id="how-it-works">
+      <div class="container">
+        <h2 class="how-it-works__title text-center mb-48">Три шага — и таблица готова</h2>
+        <div class="how-it-works__steps">
+          <div class="how-it-works__step">
+            <div class="how-it-works__step-number">01</div>
+            <div class="how-it-works__step-icon">📤</div>
+            <h3 class="how-it-works__step-title mb-16">Загрузите файлы</h3>
+            <p>PDF, сканы, фото договоров — принимаем всё</p>
+          </div>
+          <div class="how-it-works__connector"></div>
+          <div class="how-it-works__step">
+            <div class="how-it-works__step-number">02</div>
+            <div class="how-it-works__step-icon">✏️</div>
+            <h3 class="how-it-works__step-title mb-16">Выберите поля</h3>
+            <p>Укажите, какие данные нужны: сумма, дата, адрес, стороны</p>
+          </div>
+          <div class="how-it-works__connector"></div>
+          <div class="how-it-works__step">
+            <div class="how-it-works__step-number">03</div>
+            <div class="how-it-works__step-icon">📥</div>
+            <h3 class="how-it-works__step-title mb-16">Скачайте Excel</h3>
+            <p>Готовая таблица с подсветкой мест, требующих проверки</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: BENEFITS -->
+    <section class="benefits">
+      <div class="container">
+        <h2 class="benefits__title text-center mb-48">Почему риелторы выбирают TableMagic</h2>
+        <div class="benefits__grid">
+          <div class="card benefits__card">
+            <div class="benefits__icon">⚡</div>
+            <h3 class="benefits__card-title mb-16">3-4 часа экономии в день</h3>
+            <p>50 договоров обрабатываются за 15 минут вместо 4 часов</p>
+          </div>
+          <div class="card benefits__card">
+            <div class="benefits__icon">✓</div>
+            <h3 class="benefits__card-title mb-16">На 90% меньше ошибок</h3>
+            <p>Алгоритм не устаёт и не путает цифры</p>
+          </div>
+          <div class="card benefits__card">
+            <div class="benefits__icon">📊</div>
+            <h3 class="benefits__card-title mb-16">Единый формат данных</h3>
+            <p>Все договоры в одном стандарте — удобно для отчётов</p>
+          </div>
+          <div class="card benefits__card">
+            <div class="benefits__icon">🔍</div>
+            <h3 class="benefits__card-title mb-16">Подсветка спорных мест</h3>
+            <p>Непонятный почерк или скан? Система покажет, где проверить</p>
+          </div>
+          <div class="card benefits__card">
+            <div class="benefits__icon">📄</div>
+            <h3 class="benefits__card-title mb-16">Любые договоры</h3>
+            <p>Купля-продажа, аренда, допсоглашения — настройте под свой шаблон</p>
+          </div>
+          <div class="card benefits__card">
+            <div class="benefits__icon">👍</div>
+            <h3 class="benefits__card-title mb-16">Без обучения</h3>
+            <p>Интерфейс понятен с первого клика. Никаких инструкций на 50 страниц</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CASES (CAROUSEL) -->
+    <section class="cases section--light">
+      <div class="container">
+        <div class="cases__tabs">
+          <button class="cases__tab cases__tab--active" data-tab="agencies">Агентства недвижимости</button>
+          <button class="cases__tab" data-tab="realtors">Частные риелторы</button>
+          <button class="cases__tab" data-tab="legal">Юридические компании</button>
+        </div>
+
+        <div class="cases__carousel">
+          <button class="cases__arrow cases__arrow--left">&larr;</button>
+
+          <div class="cases__track">
+            <!-- Case 1: НедвижПро -->
+            <div class="cases__card card" data-category="agencies">
+              <h3 class="cases__card-title mb-24">Как «НедвижПро» сократили время на отчётность в 5 раз</h3>
+              <div class="cases__content">
+                <div class="cases__image">
+                  <div class="placeholder-image">Фото офиса НедвижПро</div>
+                </div>
+                <div class="cases__info">
+                  <div class="cases__metric mb-24">
+                    <div class="cases__metric-label">Экономия времени</div>
+                    <div class="cases__metric-value text-success">200+ часов в месяц</div>
+                  </div>
+                  <div class="cases__metric mb-24">
+                    <div class="cases__metric-label">Договоров в месяц</div>
+                    <div class="cases__metric-value text-success">800 договоров</div>
+                  </div>
+                  <blockquote class="cases__quote mb-24">
+                    «Раньше один менеджер тратил полдня на сводку. Теперь это 20 минут. Мы наконец занимаемся продажами, а не бумагами.»
+                  </blockquote>
+                  <div class="cases__author">
+                    <div class="cases__author-name">Алексей Смирнов</div>
+                    <div class="cases__author-position">Директор по продажам, НедвижПро</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Case 2: КвартираМосква -->
+            <div class="cases__card card" data-category="realtors" style="display: none;">
+              <h3 class="cases__card-title mb-24">Частный риелтор обрабатывает 50 договоров за вечер</h3>
+              <div class="cases__content">
+                <div class="cases__image">
+                  <div class="placeholder-image">Фото Марины Волковой</div>
+                </div>
+                <div class="cases__info">
+                  <div class="cases__metric mb-24">
+                    <div class="cases__metric-label">Время на договор</div>
+                    <div class="cases__metric-value text-success">2 минуты вместо 15</div>
+                  </div>
+                  <div class="cases__metric mb-24">
+                    <div class="cases__metric-label">Снижение ошибок</div>
+                    <div class="cases__metric-value text-success">На 95% меньше</div>
+                  </div>
+                  <blockquote class="cases__quote mb-24">
+                    «Я работаю один, без помощников. TableMagic — это как нанять ассистента, который не ошибается и не просит зарплату.»
+                  </blockquote>
+                  <div class="cases__author">
+                    <div class="cases__author-name">Марина Волкова</div>
+                    <div class="cases__author-position">Частный риелтор</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Case 3: ЮрДом -->
+            <div class="cases__card card" data-category="legal" style="display: none;">
+              <h3 class="cases__card-title mb-24">Юридическая компания исключила ошибки в реестрах договоров</h3>
+              <div class="cases__content">
+                <div class="cases__image">
+                  <div class="placeholder-image">Фото команды ЮрДом</div>
+                </div>
+                <div class="cases__info">
+                  <div class="cases__metric mb-24">
+                    <div class="cases__metric-label">Точность данных</div>
+                    <div class="cases__metric-value text-success">99.2%</div>
+                  </div>
+                  <div class="cases__metric mb-24">
+                    <div class="cases__metric-label">Документов в год</div>
+                    <div class="cases__metric-value text-success">12 000+</div>
+                  </div>
+                  <blockquote class="cases__quote mb-24">
+                    «Для нас критична точность. Одна ошибка в сумме — и клиент подаёт претензию. С TableMagic таких случаев больше нет.»
+                  </blockquote>
+                  <div class="cases__author">
+                    <div class="cases__author-name">Дмитрий Козлов</div>
+                    <div class="cases__author-position">Управляющий партнёр, ЮрДом</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="cases__arrow cases__arrow--right">&rarr;</button>
+        </div>
+
+        <div class="cases__dots">
+          <span class="cases__dot cases__dot--active" data-index="0"></span>
+          <span class="cases__dot" data-index="1"></span>
+          <span class="cases__dot" data-index="2"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: PRICING -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <h2 class="pricing__title text-center mb-24">Простые тарифы без скрытых платежей</h2>
+        <p class="text-center mb-48" style="color: var(--color-text-gray);">Начните бесплатно — платите только когда TableMagic станет незаменимым</p>
+
+        <div class="pricing__grid">
+          <!-- Plan 1: Старт -->
+          <div class="card pricing__card">
+            <div class="pricing__card-header">
+              <h3 class="pricing__plan-name">СТАРТ</h3>
+              <p class="pricing__plan-for">Для частных риелторов</p>
+            </div>
+            <div class="pricing__price">
+              <span class="pricing__price-value">0 ₽</span>
+              <span class="pricing__price-period">/мес</span>
+            </div>
+            <ul class="pricing__features">
+              <li class="pricing__feature">✓ 50 страниц в месяц</li>
+              <li class="pricing__feature">✓ Базовые поля (дата, сумма, стороны)</li>
+              <li class="pricing__feature">✓ Экспорт в Excel</li>
+              <li class="pricing__feature">✓ Email-поддержка</li>
+            </ul>
+            <a href="#" class="button button--secondary">Начать бесплатно</a>
+          </div>
+
+          <!-- Plan 2: Бизнес (Popular) -->
+          <div class="card pricing__card pricing__card--popular">
+            <div class="pricing__badge">🔥 ПОПУЛЯРНЫЙ ВЫБОР</div>
+            <div class="pricing__card-header">
+              <h3 class="pricing__plan-name">БИЗНЕС</h3>
+              <p class="pricing__plan-for">Для агентств до 10 человек</p>
+            </div>
+            <div class="pricing__price">
+              <span class="pricing__price-value">2 990 ₽</span>
+              <span class="pricing__price-period">/мес</span>
+            </div>
+            <ul class="pricing__features">
+              <li class="pricing__feature">✓ 500 страниц в месяц</li>
+              <li class="pricing__feature">✓ Любые поля по вашему шаблону</li>
+              <li class="pricing__feature">✓ Подсветка спорных мест</li>
+              <li class="pricing__feature">✓ Приоритетная поддержка</li>
+              <li class="pricing__feature">✓ История обработок</li>
+            </ul>
+            <a href="#" class="button button--primary">Попробовать 14 дней бесплатно</a>
+          </div>
+
+          <!-- Plan 3: Корпоративный -->
+          <div class="card pricing__card">
+            <div class="pricing__card-header">
+              <h3 class="pricing__plan-name">КОРПОРАТИВНЫЙ</h3>
+              <p class="pricing__plan-for">Для крупных агентств и сетей</p>
+            </div>
+            <div class="pricing__price">
+              <span class="pricing__price-value">По запросу</span>
+            </div>
+            <ul class="pricing__features">
+              <li class="pricing__feature">✓ Безлимитные страницы</li>
+              <li class="pricing__feature">✓ Выделенный менеджер</li>
+              <li class="pricing__feature">✓ Интеграция с вашей CRM</li>
+              <li class="pricing__feature">✓ SLA и приоритетная обработка</li>
+              <li class="pricing__feature">✓ Обучение команды</li>
+            </ul>
+            <a href="#" class="button button--secondary">Связаться с нами</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: FAQ -->
+    <section class="faq section--light" id="faq">
+      <div class="container">
+        <h2 class="faq__title text-center mb-48">Частые вопросы</h2>
+        <div class="faq__list">
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Какие форматы файлов поддерживаются?</h3>
+              <span class="faq__toggle">+</span>
+            </div>
+            <div class="faq__answer">
+              <p>PDF, JPG, PNG, TIFF и большинство форматов сканов. Можно загрузить даже фото договора с телефона — главное, чтобы текст был читаемым.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Безопасно ли загружать договоры с персональными данными?</h3>
+              <span class="faq__toggle">+</span>
+            </div>
+            <div class="faq__answer">
+              <p>Да. Все данные передаются по зашифрованному каналу (HTTPS), хранятся на защищённых серверах в России и автоматически удаляются через 30 дней после обработки. Мы не передаём данные третьим лицам.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Сколько времени занимает обработка?</h3>
+              <span class="faq__toggle">+</span>
+            </div>
+            <div class="faq__answer">
+              <p>В среднем 1-2 минуты на документ. Пакет из 50 договоров обрабатывается за 10-20 минут в зависимости от качества сканов.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Можно ли настроить свои поля для извлечения?</h3>
+              <span class="faq__toggle">+</span>
+            </div>
+            <div class="faq__answer">
+              <p>Да, на тарифах «Бизнес» и «Корпоративный». Вы указываете, какие данные нужны (номер договора, кадастровый номер, срок аренды и т.д.), и система извлекает именно их.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Что если система неправильно распознала данные?</h3>
+              <span class="faq__toggle">+</span>
+            </div>
+            <div class="faq__answer">
+              <p>Места с низкой уверенностью подсвечиваются жёлтым в итоговой таблице. Вы можете быстро проверить и поправить только эти ячейки, а не весь документ.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Работает ли с рукописными договорами?</h3>
+              <span class="faq__toggle">+</span>
+            </div>
+            <div class="faq__answer">
+              <p>Частично. Печатный текст распознаётся с точностью 95%+, рукописный — около 70-80% в зависимости от почерка. Рукописные поля будут подсвечены для ручной проверки.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <div class="faq__question">
+              <h3>Есть ли пробный период?</h3>
+              <span class="faq__toggle">+</span>
+            </div>
+            <div class="faq__answer">
+              <p>Да, тариф «Старт» бесплатен навсегда (50 страниц/месяц). На тарифе «Бизнес» — 14 дней бесплатного тестирования без ввода карты.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10: FINAL CTA -->
+    <section class="cta">
+      <div class="container text-center">
+        <h2 class="cta__title mb-24">Перестаньте тратить время на рутину</h2>
+        <p class="cta__subtitle mb-48">Начните с 50 бесплатных страниц прямо сейчас</p>
+        <a href="#" class="button button--white">Попробовать бесплатно</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SECTION 11: FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__column">
+          <div class="footer__logo">TableMagic</div>
+          <p class="footer__description">Сервис автоматического извлечения данных из договоров для риелторов и агентств недвижимости.</p>
+          <p class="footer__copyright">© 2024 TableMagic. Все права защищены.</p>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__column-title">Продукт</h4>
+          <ul class="footer__links">
+            <li><a href="#how-it-works">Как это работает</a></li>
+            <li><a href="#pricing">Тарифы</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#">Войти</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__column-title">Компания</h4>
+          <ul class="footer__links">
+            <li><a href="#">О нас</a></li>
+            <li><a href="#">Блог</a></li>
+            <li><a href="#">Контакты</a></li>
+            <li><a href="#">Вакансии</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__column-title">Правовая информация</h4>
+          <ul class="footer__links">
+            <li><a href="#">Политика конфиденциальности</a></li>
+            <li><a href="#">Пользовательское соглашение</a></li>
+            <li><a href="#">Обработка персональных данных</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="footer__contacts">
+          Контакты: <a href="mailto:hello@tablemagic.ru">hello@tablemagic.ru</a> |
+          <a href="tel:+74951234567">+7 (495) 123-45-67</a>
+        </div>
+        <div class="footer__social">
+          <a href="#" aria-label="Telegram">TG</a>
+          <a href="#" aria-label="VK">VK</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
